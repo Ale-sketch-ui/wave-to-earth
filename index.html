@@ -1,0 +1,210 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A little universe of wave to earth. Un pequeño espacio dedicado a su música.">
+    <title>A little universe of wave to earth</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <a href="#home" class="logo">wave to earth<span>.</span></a>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">
+            ☰
+        </button>
+
+        <nav class="nav-links" id="navLinks">
+            <a href="#home">Inicio</a>
+            <a href="#about">La banda</a>
+            <a href="#music">Música</a>
+            <a href="#universe">Universo</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- PORTADA -->
+        <section class="hero" id="home">
+            <div class="hero-overlay"></div>
+
+            <div class="hero-content">
+                <p class="eyebrow">A LITTLE UNIVERSE DEDICATED TO</p>
+
+                <h1>
+                    wave to<br>
+                    <span>earth.</span>
+                </h1>
+
+                <p class="hero-description">
+                    Somewhere between the ocean and the sky,
+                    there's a little world made of music.
+                </p>
+
+                <a href="#about" class="main-button">
+                    Explore the universe <span>↗</span>
+                </a>
+            </div>
+
+            <div class="hero-bottom">
+                <span>INDEPENDENT FAN PROJECT</span>
+                <span>SEOUL · SOUTH KOREA</span>
+            </div>
+
+            <div class="floating-circle circle-one"></div>
+            <div class="floating-circle circle-two"></div>
+        </section>
+
+        <!-- INTRODUCCIÓN -->
+        <section class="intro section" id="about">
+            <div class="section-label">01 — GET TO KNOW THEM</div>
+
+            <div class="intro-grid">
+                <div>
+                    <p class="small-title">A sound that feels like home</p>
+                    <h2>
+                        More than<br>
+                        just <span>music.</span>
+                    </h2>
+                </div>
+
+                <div class="intro-text">
+                    <p>
+                        wave to earth es una banda surcoreana conocida
+                        por su sonido indie rock, sus atmósferas suaves
+                        y una identidad musical muy particular.
+                    </p>
+
+                    <p>
+                        Este pequeño universo nace para explorar
+                        su historia, sus canciones y todo aquello
+                        que hace especial a su música.
+                    </p>
+
+                    <a href="#music" class="text-link">
+                        Discover their music ↗
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- MÚSICA -->
+        <section class="music section" id="music">
+            <div class="section-label">02 — THE SOUND</div>
+
+            <div class="section-heading">
+                <div>
+                    <p class="small-title">Listen and discover</p>
+                    <h2>Their <span>music.</span></h2>
+                </div>
+
+                <p class="heading-description">
+                    Songs for quiet afternoons,
+                    long nights and everything in between.
+                </p>
+            </div>
+
+            <div class="music-grid">
+
+                <article class="music-card album-one">
+                    <div class="album-art">
+                        <span class="album-number">01</span>
+                        <div class="album-symbol">☁</div>
+                        <span class="album-caption">0.1</span>
+                    </div>
+                    <div class="album-info">
+                        <div>
+                            <h3>0.1 flaws and all.</h3>
+                            <p>EP · 2023</p>
+                        </div>
+                        <span class="album-arrow">↗</span>
+                    </div>
+                </article>
+
+                <article class="music-card album-two">
+                    <div class="album-art">
+                        <span class="album-number">02</span>
+                        <div class="album-symbol">〰</div>
+                        <span class="album-caption">SUMMER</span>
+                    </div>
+                    <div class="album-info">
+                        <div>
+                            <h3>summer flows 0.02</h3>
+                            <p>EP · 2020</p>
+                        </div>
+                        <span class="album-arrow">↗</span>
+                    </div>
+                </article>
+
+                <article class="music-card album-three">
+                    <div class="album-art">
+                        <span class="album-number">03</span>
+                        <div class="album-symbol">✳</div>
+                        <span class="album-caption">PLAY</span>
+                    </div>
+                    <div class="album-info">
+                        <div>
+                            <h3>play with earth! 0.03</h3>
+                            <p>Album · 2024</p>
+                        </div>
+                        <span class="album-arrow">↗</span>
+                    </div>
+                </article>
+
+            </div>
+
+            <p class="music-note">
+                * Album artwork in this first version is an original
+                decorative design, not official cover art.
+            </p>
+        </section>
+
+        <!-- UNIVERSO -->
+        <section class="universe section" id="universe">
+            <div class="universe-content">
+                <div class="section-label">03 — A LITTLE UNIVERSE</div>
+
+                <p class="small-title">Take a moment for yourself</p>
+
+                <h2>
+                    Let the music<br>
+                    <span>find you.</span>
+                </h2>
+
+                <p>
+                    Sometimes, all we need is a song,
+                    a little silence and a place to get lost.
+                </p>
+
+                <button class="quote-button" id="quoteButton">
+                    Give me a little reminder ✧
+                </button>
+
+                <div class="quote-result" id="quoteResult">
+                    Take your time. There's no rush.
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <a href="#home" class="footer-logo">wave to earth<span>.</span></a>
+        <p>A little universe made with care.</p>
+        <p class="copyright">
+            Unofficial fan-made project. All rights belong to their respective owners.
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+
